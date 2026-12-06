@@ -1,6 +1,11 @@
 {
-  "latest": "1.40.1",
+  "latest": "1.40.2",
   "minimum": "1.28.0",
   "url": "https://github.com/tatonkoduje/pianotracker/releases/latest",
-  "notes": ""
+  "notes": "",
+  "firmware": {
+    "latest": "0.16.4",
+    "url": "https://github.com/tatonkoduje/pianotracker/releases/tag/firmware-0.16.4",
+    "notes": ""
+  }
 }
