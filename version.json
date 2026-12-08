@@ -1,8 +1,9 @@
 {
-  "latest": "1.40.4",
+  "latest": "1.40.5",
   "minimum": "1.28.0",
   "url": "https://github.com/tatonkoduje/jazzbar/releases/latest",
-  "notes": "Nowa ikona i ekran startowy",
+  "apk": "https://github.com/tatonkoduje/jazzbar/releases/download/ptmini-1.40.5-137/ptmini-1.40.5-137-arm64.apk",
+  "notes": "Aktualizacja prosto z aplikacji",
   "firmware": {
     "latest": "0.16.7",
     "url": "https://github.com/tatonkoduje/jazzbar/releases/tag/firmware-0.16.7",
