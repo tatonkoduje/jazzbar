@@ -1,9 +1,9 @@
 {
-  "latest": "1.41.5",
+  "latest": "1.41.11",
   "minimum": "1.28.0",
   "url": "https://github.com/tatonkoduje/jazzbar/releases/latest",
-  "apk": "https://github.com/tatonkoduje/jazzbar/releases/download/ptmini-1.41.5-159/ptmini-1.41.5-159-arm64.apk",
-  "notes": "Library: wycinaj ulubione fragmenty sesji",
+  "apk": "https://github.com/tatonkoduje/jazzbar/releases/download/ptmini-1.41.11-165/ptmini-1.41.11-165-arm64.apk",
+  "notes": "Dźwięk z klawiatury na telefonie, nowy widok Instrument",
   "firmware": {
     "latest": "0.16.7",
     "url": "https://github.com/tatonkoduje/jazzbar/releases/tag/firmware-0.16.7",
