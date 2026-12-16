@@ -1,9 +1,9 @@
 {
-  "latest": "1.41.12",
+  "latest": "1.42.0",
   "minimum": "1.28.0",
   "url": "https://github.com/tatonkoduje/jazzbar/releases/latest",
-  "apk": "https://github.com/tatonkoduje/jazzbar/releases/download/ptmini-1.41.12-166/ptmini-1.41.12-166-arm64.apk",
-  "notes": "Aktualizacje sprawdzane z nowego miejsca",
+  "apk": "https://github.com/tatonkoduje/jazzbar/releases/download/ptmini-1.42.0-167/ptmini-1.42.0-167-arm64.apk",
+  "notes": "Cele tygodniowe, zielony znacznik przy wykonanych ćwiczeniach, ósemki w metronomie, skale etiopskie i Motherland",
   "firmware": {
     "latest": "0.16.7",
     "url": "https://github.com/tatonkoduje/jazzbar/releases/tag/firmware-0.16.7",
